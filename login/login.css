@@ -1,0 +1,253 @@
+/* Reset & base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html, body {
+  height: 100%;
+}
+body {
+  font-family: 'Inter', Arial, sans-serif;
+  background: #f6f6f6;
+  color: #222;
+  line-height: 1.6;
+}
+.pagina {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Header */
+.titulo-principal {
+  text-align: center;
+  padding: 28px 12px;
+  background: linear-gradient(120deg, #2a7269, #1d4d6f);
+  color: #fff;
+}
+.titulo-principal h1 {
+  font-size: 42px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+.subtitulo {
+  font-size: 18px;
+  opacity: 0.9;
+}
+
+/* Menú */
+.menu {
+  background: #2a7269;
+  padding: 14px 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.menu ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 36px;
+  flex-wrap: wrap;
+  margin: 0;
+  padding: 0;
+}
+
+.menu a:not(.icono-login) {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 600;
+  font-size: 15px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  transition: background 0.3s ease;
+}
+
+.menu a:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* Ícono de usuario */
+.icono-login {
+  position: absolute;
+  right: 30px;
+  background: #f5da60;
+  color: #2a7269;
+  border-radius: 90%;
+  padding: 8px;
+  font-size: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform .3s ease, background .3s ease;
+}
+
+.icono-login:hover {
+  background: #ffe066;
+  transform: scale(1.1);
+}
+    
+/* --- Estilo específico del login --- */
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 70vh;
+    flex-direction: column;
+    text-align: center;
+}
+
+.login-box {
+    background: #fff;
+    padding: 36px 48px;
+    border-radius: 16px;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.15);
+    max-width: 380px;
+    width: 90%;
+}
+
+.login-box h2 {
+    color: #1d4d6f;
+    margin-bottom: 20px;
+    font-size: 26px;
+    font-weight: 800;
+}
+
+.login-box form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.login-box input {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1.5px solid #ccc;
+    font-size: 15px;
+    outline: none;
+    transition: border 0.3s ease;
+}
+
+.login-box input:focus {
+    border-color: #2a7269;
+}
+
+.login-box button {
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(120deg, #2a7269, #1d4d6f);
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.login-box button:hover {
+    background: linear-gradient(120deg, #1d4d6f, #2a7269);
+    transform: translateY(-2px);
+}
+
+.login-box button:active {
+    transform: translateY(0);
+}
+
+.login-box p {
+    margin-top: 16px;
+    font-size: 14px;
+}
+
+.login-box a {
+    color: #2a7269;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.login-box a:hover {
+    text-decoration: underline;
+}
+
+/* Alertas mejoradas */
+.alerta-error,
+.alerta-success {
+    max-width: 450px;
+    width: 90%;
+    padding: 14px 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    font-weight: 600;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    animation: slideDown 0.4s ease-out;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.alerta-error {
+    background: #ffe5e5;
+    color: #c92a2a;
+    border-left: 5px solid #c92a2a;
+}
+
+.alerta-success {
+    background: #e7f5e7;
+    color: #2f7d2f;
+    border-left: 5px solid #2f7d2f;
+}
+
+.alerta-error i,
+.alerta-success i {
+    font-size: 20px;
+}
+
+/* Animación para las alertas */
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Footer */
+.site-footer {
+  background: #111;
+  color: #fff;
+  padding: 22px 12px;
+  text-align: center;
+  font-size: 14px;
+  margin-top: auto;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .login-box {
+        padding: 28px 32px;
+    }
+    
+    .titulo-principal h1 {
+        font-size: 32px;
+    }
+    
+    .menu {
+        padding: 14px 20px;
+    }
+    
+    .menu ul {
+        gap: 20px;
+    }
+    
+    .icono-login {
+        right: 15px;
+    }
+}

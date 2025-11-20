@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>RitmoClip | Sin servicio 😼</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    /* Reset & base */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Inter', Arial, sans-serif;
+      background: linear-gradient(120deg, #2a7269, #1d4d6f);
+      color: #fff;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Header */
+    header {
+      text-align: center;
+      padding: 28px 12px;
+      background: rgba(0,0,0,0.2);
+    }
+    header h1 {
+      font-size: 42px;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+    header p {
+      font-size: 18px;
+      opacity: 0.9;
+    }
+
+    /* Contenido principal */
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    .gato {
+      font-size: 100px;
+      animation: flotar 2.5s ease-in-out infinite alternate;
+      margin-bottom: 20px;
+    }
+    @keyframes flotar {
+      from { transform: translateY(0px); }
+      to { transform: translateY(-12px); }
+    }
+
+    h2 {
+      font-size: 28px;
+      margin-bottom: 14px;
+      color: #f5da60;
+      text-shadow: 0 0 6px rgba(0,0,0,0.4);
+    }
+    p {
+      max-width: 600px;
+      font-size: 18px;
+      line-height: 1.6;
+      margin-bottom: 30px;
+      opacity: 0.95;
+    }
+
+    .boton {
+      background: #f5da60;
+      color: #2a7269;
+      font-weight: bold;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: transform .3s ease, background .3s ease;
+    }
+    .boton:hover {
+      background: #ffe066;
+      transform: scale(1.1);
+    }
+
+    /* Footer */
+    footer {
+      background: #111;
+      color: #fff;
+      text-align: center;
+      padding: 18px 12px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>🎬 RitmoClip 🎶</h1>
+    <p>✨ Tu dosis de cine y música 🙃</p>
+  </header>
+
+  <!-- MAIN -->
+  <main>
+    <div class="gato">😼</div>
+    <h2>¡Ups! Los gatos malévolos tomaron el control 😈</h2>
+    <p>El sistema está en mantenimiento temporal...  
+    Los servidores están siendo ocupados para fiestas felinas 🐾🎉  
+    Prometemos que volveremos cuando los ronroneos se calmen 😹</p>
+    <button class="boton" onclick="volverInicio()">Intentar de nuevo</button>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>😼 Powered by gatos traviesos con acceso root desde 2025 😼</p>
+  </footer>
+
+  <script>
+    function volverInicio() {
+      alert("Los gatos dicen: 'Aún no, humano... pero puedes intentarlo 😼'");
+      setTimeout(() => {
+        window.location.href = 'inicio.html';
+      }, 1000);
+    }
+  </script>
+
+</body>
+</html>
